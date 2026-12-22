@@ -1,4 +1,5 @@
-﻿import { useCallback, useRef, useState, type PointerEvent } from 'react';
+/* Copyright © 2026 Osborne Ferds. All rights reserved. */
+import { useCallback, useRef, useState, type PointerEvent } from 'react';
 import pdfWorker from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 
 type Tool = 'image' | 'pdf' | 'text' | 'csv' | 'markdown';
@@ -379,3 +380,4 @@ function App() {
   </div>;
 }
 export default App;
+
