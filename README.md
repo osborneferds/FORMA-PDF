@@ -2,6 +2,8 @@
 
 Forma is a browser based file utility app. Uploaded file contents remain in the active browser tab and are processed locally; this project has no database, storage service, upload API, or background worker.
 
+**Copyright © 2026 Osborne Ferds. All rights reserved.** No license is granted to copy, modify, or redistribute this project.
+
 ## Run locally
 
 Requires Node.js 20.19+ or 22.12+.
@@ -36,3 +38,4 @@ Files are not sent to a server by the app. Processing is local to the browser ta
 ## Deployment
 
 Build the static site with `npm run build` and deploy the contents of `dist/` to any static web host. No database, storage bucket, or environment variables are required. Serve it over HTTPS in production.
+
