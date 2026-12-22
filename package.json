@@ -1,5 +1,7 @@
 {
   "name": "forma-file-tools",
+  "author": "Osborne Ferds",
+  "license": "UNLICENSED",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -25,3 +27,4 @@
     "vite": "latest"
   }
 }
+
